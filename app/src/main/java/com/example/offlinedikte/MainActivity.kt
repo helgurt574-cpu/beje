@@ -1,5 +1,7 @@
 package com.example.offlinedikte
 
+import ai.cleanads.sdk.CleanAds
+import ai.cleanads.sdk.CleanAdsListener
 import android.Manifest
 import android.app.Activity
 import android.content.ClipData
@@ -13,6 +15,7 @@ import android.media.MediaRecorder
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
+import android.os.SystemClock
 import android.text.format.Formatter
 import android.util.Log
 import android.view.View
@@ -60,6 +63,7 @@ class MainActivity : AppCompatActivity() {
 
     private lateinit var contentLayout: View
     private lateinit var controlsLayout: View
+    private lateinit var adContainer: View
     private lateinit var toolbar: MaterialToolbar
     private lateinit var modelChip: Chip
     private lateinit var statusTextView: TextView
@@ -193,6 +197,7 @@ class MainActivity : AppCompatActivity() {
     private fun bindViews() {
         contentLayout = findViewById(R.id.contentLayout)
         controlsLayout = findViewById(R.id.controlsLayout)
+        adContainer = findViewById(R.id.adContainer)
         toolbar = findViewById(R.id.toolbar)
         modelChip = findViewById(R.id.modelChip)
         statusTextView = findViewById(R.id.statusTextView)
@@ -224,6 +229,7 @@ class MainActivity : AppCompatActivity() {
             )
             // Klavye açıkken metne daha fazla yer kalsın diye alt kontroller gizlenir.
             controlsLayout.isVisible = !imeVisible
+            adContainer.isVisible = !imeVisible
             WindowInsetsCompat.CONSUMED
         }
     }
@@ -835,12 +841,30 @@ class MainActivity : AppCompatActivity() {
             runOnUiThread {
                 result.onSuccess {
                     showSnackbar(getString(R.string.file_saved, format.extension.uppercase(Locale.ROOT)))
+                    maybeShowInterstitial()
                 }.onFailure {
                     Log.e(TAG, "Dışa aktarma başarısız", it)
                     showSnackbar(getString(R.string.file_failed))
                 }
             }
         }
+    }
+
+    /** Başarılı kaydetmeden sonra geçiş reklamı; dikte sırasında hiç, en fazla birkaç dakikada bir. */
+    private fun maybeShowInterstitial() {
+        if (isFinishing || isDestroyed || isListening) return
+        val now = SystemClock.elapsedRealtime()
+        if (lastInterstitialAt != 0L && now - lastInterstitialAt < INTERSTITIAL_INTERVAL_MS) return
+        lastInterstitialAt = now
+        CleanAds.showInterstitial(
+            this,
+            getString(R.string.ad_interstitial_placement),
+            listener = object : CleanAdsListener {
+                override fun onFailed(reason: String) {
+                    Log.i(TAG, "Geçiş reklamı yok: $reason")
+                }
+            }
+        )
     }
 
     // endregion
@@ -1150,6 +1174,10 @@ class MainActivity : AppCompatActivity() {
 
     companion object {
         private const val TAG = "MainActivity"
+        private const val INTERSTITIAL_INTERVAL_MS = 3 * 60_000L
+
+        /** Süreç boyunca son geçiş reklamı zamanı (döndürmede sıfırlanmasın diye burada). */
+        private var lastInterstitialAt = 0L
         private const val SAMPLE_RATE = 16_000
         private const val PREFS_NAME = "orato_prefs"
         private const val PREF_LEGACY_LANGUAGE = "ui_language"

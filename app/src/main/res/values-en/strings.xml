@@ -99,5 +99,5 @@
 
     <string name="dialog_ui_language">App language</string>
     <string name="about_title">About Bêje</string>
-    <string name="about_message">Version %1$s\n\nBêje turns your speech into text entirely on your device. Audio is never stored and no data is sent over the internet. The internet is only used to download language packs from Google Play.\n\nOpen-source components: Vosk and Kaldi models (Apache 2.0), JNA (Apache 2.0), AndroidX and Material Components (Apache 2.0).</string>
+    <string name="about_message">Version %1$s\n\nBêje turns your speech into text entirely on your device. Audio is never stored and your speech is never sent over the internet. Bêje is free and supported by ads: the internet is only used to download language packs from Google Play and to show ads. The ad provider receives only a random install ID and the device language, never your speech or text.\n\nOpen-source components: Vosk and Kaldi models (Apache 2.0), JNA (Apache 2.0), AndroidX and Material Components (Apache 2.0), CleanAds SDK (MIT).</string>
 </resources>

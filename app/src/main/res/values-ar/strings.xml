@@ -103,5 +103,5 @@
 
     <string name="dialog_ui_language">لغة الواجهة</string>
     <string name="about_title">حول Bêje</string>
-    <string name="about_message">الإصدار %1$s\n\nيحوّل Bêje كلامك إلى نص بالكامل على جهازك. لا يتم حفظ الصوت ولا تُرسل أي بيانات عبر الإنترنت. يُستخدم الإنترنت فقط لتنزيل حزم اللغات من Google Play.\n\nمكوّنات مفتوحة المصدر: نماذج Vosk وKaldi ‏(Apache 2.0)، JNA ‏(Apache 2.0)، AndroidX وMaterial Components ‏(Apache 2.0).</string>
+    <string name="about_message">الإصدار %1$s\n\nيحوّل Bêje كلامك إلى نص بالكامل على جهازك. لا يتم حفظ الصوت ولا يُرسل كلامك عبر الإنترنت أبدًا. Bêje مجاني ومدعوم بالإعلانات: يُستخدم الإنترنت فقط لتنزيل حزم اللغات من Google Play ولعرض الإعلانات. لا يتلقى مزوّد الإعلانات سوى معرّف تثبيت عشوائي ولغة الجهاز، وليس كلامك أو نصك.\n\nمكوّنات مفتوحة المصدر: نماذج Vosk وKaldi ‏(Apache 2.0)، JNA ‏(Apache 2.0)، AndroidX وMaterial Components ‏(Apache 2.0)، CleanAds SDK ‏(MIT).</string>
 </resources>

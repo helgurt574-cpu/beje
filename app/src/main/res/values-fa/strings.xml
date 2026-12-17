@@ -99,5 +99,5 @@
 
     <string name="dialog_ui_language">زبان برنامه</string>
     <string name="about_title">دربارهٔ Bêje</string>
-    <string name="about_message">نسخهٔ %1$s\n\nBêje گفتار شما را کاملاً روی دستگاه به متن تبدیل می‌کند. صدا ذخیره نمی‌شود و هیچ داده‌ای از طریق اینترنت ارسال نمی‌شود. اینترنت فقط برای دانلود بسته‌های زبان از Google Play استفاده می‌شود.\n\nاجزای متن‌باز: مدل‌های Vosk و Kaldi ‏(Apache 2.0)، JNA ‏(Apache 2.0)، AndroidX و Material Components ‏(Apache 2.0).</string>
+    <string name="about_message">نسخهٔ %1$s\n\nBêje گفتار شما را کاملاً روی دستگاه به متن تبدیل می‌کند. صدا ذخیره نمی‌شود و گفتار شما هرگز از طریق اینترنت ارسال نمی‌شود. Bêje رایگان است و با تبلیغات پشتیبانی می‌شود: اینترنت فقط برای دانلود بسته‌های زبان از Google Play و نمایش تبلیغات استفاده می‌شود. ارائه‌دهندهٔ تبلیغات فقط یک شناسهٔ نصب تصادفی و زبان دستگاه را دریافت می‌کند، نه گفتار یا متن شما را.\n\nاجزای متن‌باز: مدل‌های Vosk و Kaldi ‏(Apache 2.0)، JNA ‏(Apache 2.0)، AndroidX و Material Components ‏(Apache 2.0)، CleanAds SDK ‏(MIT).</string>
 </resources>

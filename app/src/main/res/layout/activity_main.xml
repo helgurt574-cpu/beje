@@ -235,5 +235,20 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/micPulseView" />
         </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Reklam alanı: mikrofon düğmesinden ayrı, en altta. Reklam yüklenmezse görünmez. -->
+        <FrameLayout
+            android:id="@+id/adContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="8dp">
+
+            <ai.cleanads.sdk.CleanAdsBannerView
+                android:id="@+id/adBanner"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                app:cleanadsPlacementId="@string/ad_banner_placement" />
+        </FrameLayout>
     </LinearLayout>
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- CleanAds SDK etiketleri -->
+    <string name="cleanads_ad_label">Ad</string>
+    <string name="cleanads_test_ad_label">Test ad</string>
+    <string name="cleanads_close">Close</string>
+    <string name="cleanads_learn_more">Learn more</string>
+</resources>

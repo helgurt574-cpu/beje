@@ -11,6 +11,11 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
+        // CleanAds reklam SDK'sı yalnızca JitPack'ten dağıtılıyor; yalnızca o grubu buradan çek.
+        maven {
+            url = uri("https://jitpack.io")
+            content { includeGroup("com.github.cleanads") }
+        }
     }
 }
 

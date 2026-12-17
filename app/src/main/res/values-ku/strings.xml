@@ -99,5 +99,5 @@
 
     <string name="dialog_ui_language">Zimanê navrûyê</string>
     <string name="about_title">Derbarê Bêje</string>
-    <string name="about_message">Guherto %1$s\n\nBêje axaftina te bi tevahî li ser cîhazê dike nivîs. Deng nayê tomarkirin û tu dane ji înternetê re nayê şandin. Înternet tenê ji bo daxistina pakêtên zimanî ji Google Play tê bikaranîn.\n\nPêkhateyên çavkaniya vekirî: modelên Vosk û Kaldi (Apache 2.0), JNA (Apache 2.0), AndroidX û Material Components (Apache 2.0).</string>
+    <string name="about_message">Guherto %1$s\n\nBêje axaftina te bi tevahî li ser cîhazê dike nivîs. Deng nayê tomarkirin û axaftina te qet ji înternetê re nayê şandin. Bêje belaş e û bi reklaman tê piştgirîkirin: înternet tenê ji bo daxistina pakêtên zimanî ji Google Play û nîşandana reklaman tê bikaranîn. Pêşkêşkarê reklaman tenê nasnameyeke sazkirinê ya bêserûber û zimanê cîhazê distîne, qet axaftin an nivîsa te nastîne.\n\nPêkhateyên çavkaniya vekirî: modelên Vosk û Kaldi (Apache 2.0), JNA (Apache 2.0), AndroidX û Material Components (Apache 2.0), CleanAds SDK (MIT).</string>
 </resources>

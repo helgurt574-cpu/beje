@@ -107,5 +107,5 @@
 
     <string name="dialog_ui_language">Arayüz dili</string>
     <string name="about_title">Bêje hakkında</string>
-    <string name="about_message">Sürüm %1$s\n\nBêje konuşmanızı tamamen cihaz üzerinde yazıya döker. Ses kaydedilmez ve hiçbir veri internete gönderilmez. İnternet yalnızca dil paketlerini Google Play üzerinden indirmek için kullanılır.\n\nAçık kaynak bileşenler: Vosk ve Kaldi modelleri (Apache 2.0), JNA (Apache 2.0), AndroidX ve Material Components (Apache 2.0).</string>
+    <string name="about_message">Sürüm %1$s\n\nBêje konuşmanızı tamamen cihaz üzerinde yazıya döker. Ses kaydedilmez ve konuşmanız hiçbir zaman internete gönderilmez. Bêje ücretsizdir ve reklamlarla desteklenir: internet yalnızca dil paketlerini Google Play\'den indirmek ve reklam göstermek için kullanılır. Reklam sağlayıcısına konuşmanız veya metniniz değil, yalnızca rastgele bir kurulum kimliği ve cihaz dili gönderilir.\n\nAçık kaynak bileşenler: Vosk ve Kaldi modelleri (Apache 2.0), JNA (Apache 2.0), AndroidX ve Material Components (Apache 2.0), CleanAds SDK (MIT).</string>
 </resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- CleanAds yerleşim kimlikleri (cleanads.ai panelindeki "Bêje" uygulaması) -->
+    <string name="ad_banner_placement" translatable="false">pl_1uBDba-p06n0</string>
+    <string name="ad_interstitial_placement" translatable="false">pl_07-lgEMANpIc</string>
+    <!-- CleanAds SDK etiketleri -->
+    <string name="cleanads_ad_label">Reklam</string>
+    <string name="cleanads_test_ad_label">Test reklamı</string>
+    <string name="cleanads_close">Kapat</string>
+    <string name="cleanads_learn_more">Daha fazla bilgi</string>
+</resources>
